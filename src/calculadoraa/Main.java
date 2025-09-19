@@ -17,7 +17,8 @@ public class Main {
 			//Preguntar 2 números y operador, en orden
 			float num1 = scanner.nextFloat();
 			float num2 = scanner.nextFloat();
-			String operador = scanner.next();
+			scanner.nextLine();
+			String operador = scanner.nextLine();
 			
 			//Hacer la operacion (Ver función calcular) e imprimir el valor devuelto
 			System.out.println("Resultado: " + calcular(num1, num2, operador));
